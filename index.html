@@ -1,0 +1,188 @@
+
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Frugo Transport – Transport Międzynarodowy i Logistyka</title>
+
+  <meta name="description" content="Frugo Transport – Usługi transportowe, logistyka oraz spedycja. Nowoczesna flota i profesjonalna obsługa klienta.">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Frugo Transport</title> <!-- Frugo Transport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>Witamy w Frugo Transport VS</h1>
+</body>
+</html>
+
+
+  <style>
+    :root{
+      --bg:#f5f7fb; --card:300101; --accent:#6b0000; --muted:#000000; --radius:12px;
+      font-family: Inter, system-ui, sans-serif;
+    }
+    body{margin:0;background:var(--bg);color:#000000}
+    header{background:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.06);}
+    .container{max-width:1100px;margin:0 auto;padding:24px;}
+    .topbar{display:flex;align-items:center;justify-content:space-between;}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+    .logo{width:48px;height:48px;background:var(--accent);border-radius:12px;display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:20px;}
+    nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-weight:600;}
+    nav a.cta{background:var(--accent);padding:8px 14px;border-radius:8px;color:#000000;}
+
+    /* HERO */
+    .hero{padding:50px 0;display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center;}
+    h1{font-size:36px;margin:10px 0;}
+    p.lead{color:var(--muted);font-size:17px;}
+    .btn{padding:12px 18px;border-radius:10px;border:none;cursor:pointer;font-weight:700}
+    .btn.primary{background:var(--accent);color:#696969}
+    .btn.ghost{border:1px solid #000000;background:transparent;color:#696969}
+
+    /* SEKCJE */
+    section{padding:40px 0;}
+    h2{margin-bottom:10px;font-size:27px;}
+
+    /* Cards */
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:20px;}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 18px rgba(0,0,0,0.05);}
+    .card p{color:var(--muted);font-size:14px;}
+
+    /* Fleet */
+    .fleet{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px;}
+    .truck{background:#fff;border-radius:12px;padding:12px;box-shadow:0 8px 18px rgba(0,0,0,0.05);display:flex;gap:12px;}
+    .truck img{width:90px;height:60px;object-fit:cover;border-radius:8px;background:#eee;}
+
+    /* Contact form */
+    form{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.05);}
+    input,textarea{width:100%;padding:10px;border-radius:8px;margin-bottom:10px;border:1px solid #ccc;}
+    button{cursor:pointer;}
+
+    footer{text-align:center;padding:20px;color:var(--muted);}
+    
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="container topbar">
+    <a class="brand" href="#">
+      <div class="logo">FT</div>
+      <div>
+        <strong>Frugo Transport</strong><br>
+        <span style="font-size:13px;color:var(--muted)">Transport • Spedycja • Logistyka</span>
+      </div>
+    </a>
+    <nav>
+      <a href="#services">Usługi</a>
+      <a href="#fleet">Flota</a>
+      <a href="#contact" class="cta">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h1>Profesjonalny transport i logistyka na terenie całej Europy oraz Kraju</h1>
+      <p class="lead">Frugo Transport to nowoczesna firma logistyczna oferująca transport międzynarodowy, krajowy oraz magazynowanie.</p>
+
+      <div style="margin-top:18px;">
+        <button class="btn primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Skontaktuj się z nami</button>
+        <button class="btn ghost" onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">Poznaj ofertę</button>
+      </div>
+    </div>
+
+    <div style="background:#fff;padding:20px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.05);">
+      <strong>Informacje kontaktowe</strong>
+      <p style="font-size:14px;color:var(--muted);">
+        E-mail: kontakt@frugo-transport.pl
+      </p>
+      <button class="btn primary" style="width:100%;" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Napisz wiadomość</button>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Usługi transportowe</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Transport międzynarodowy</h3>
+        <p>Kompleksowa obsługa przewozów na terenie całej Europy.</p>
+      </div>
+      <div class="card">
+        <h3>Transport krajowy</h3>
+        <p>Szybkie i bezpieczne dostawy na terenie Polski.</p>
+      </div>
+      <div class="card">
+        <h3>Transport chłodniczy</h3>
+        <p>Kontrola temperatury i monitoring ładunku.</p>
+      </div>
+      <div class="card">
+             </div>
+    </div>
+  </section>
+
+  <!-- FLEET -->
+  <section id="fleet">
+    <h2>Nasza Flota</h2>
+    <p style="color:var(--muted);font-size:14px;">Nowoczesne pojazdy spełniające normy Euro 6.
+Wszystkie nasze pojazdy znajdują się na firmowym Discordzie</p>
+<a href="https://discord.gg/5f9xmnWVS" target="_blank">Dołącz do naszego Discorda</a>
+ Rekrutacja dla nowych kierowców rozpoczyna się 1 grudnia od godziny 18.30, potrwa do 31 grudnia bieżącgo roku do godziny 23.30   
+   
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Kontakt</h2>
+    <div style="display:grid;grid-template-columns:1fr 400px;gap:20px;">
+      <div>
+        <p style="color:var(--muted);font-size:15px;">Skontaktuj się z nami w sprawie współpracy, badź chęci zatrudnienia w naszej firmie.</p>
+         
+          
+        <p>
+          <strong>Frugo Transport</strong><br>
+          ul. Cieszyńska 46A <br>
+          43-241 Łąka<br><br>
+          Tymczasowo prosimy wysyłać widomości na instagram Frugo Transport.
+        </p>
+      </div>
+
+      <form onsubmit="return sendForm(event)">
+        <input type="text" id="name" placeholder="Imię i nazwisko" required>
+        <input type="email" id="email" placeholder="Adres e-mail" required>
+        <textarea id="msg" rows="5" placeholder="Wiadomość" required></textarea>
+        <button class="btn primary" style="width:100%;">Wyślij</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © est2023 Frugo Transport 
+</footer>
+
+<script>
+function sendForm(e){
+  e.preventDefault();
+  alert("Dziękujemy! Wiadomość została wysłana (symulacja).");
+  e.target.reset();
+}
+</script>
+
+</body>
+</html>
